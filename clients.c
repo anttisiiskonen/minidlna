@@ -245,6 +245,13 @@ struct client_type_s client_types[] =
 	  EModelName
 	},
 
+	{ EWiiMHome,
+	  FLAG_FORCE_SORT,
+	  "WiiMHome",
+	  "WiiMHome/",
+	  EUserAgent
+	},
+
 	{ EMarantzDMP,
 	  FLAG_DLNA | FLAG_MIME_WAV_WAV,
 	  "marantz DMP",

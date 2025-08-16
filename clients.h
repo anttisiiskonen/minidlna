@@ -85,6 +85,7 @@ enum client_types {
 	ENetFrontLivingConnect,
 	EKodi,
 	EMovian,
+	EWiiMHome,
 	EStandardDLNA150,
 	EStandardUPnP
 };
